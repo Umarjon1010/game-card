@@ -27,6 +27,20 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
+.game-card--favorite {
+  border-color: rgba(250, 204, 21, 0.65);
+  box-shadow:
+    0 24px 48px -14px rgba(250, 204, 21, 0.24),
+    inset 0 1px 0 rgba(254, 240, 138, 0.2);
+}
+
+.game-card--favorite:hover {
+  border-color: rgba(250, 204, 21, 0.85);
+  box-shadow:
+    0 28px 52px -12px rgba(250, 204, 21, 0.35),
+    inset 0 1px 0 rgba(254, 240, 138, 0.25);
+}
+
 .game-card__icon-wrap {
   width: 84px;
   height: 84px;
@@ -77,4 +91,69 @@
   font-size: 13px;
   font-weight: 500;
   color: #94a3b8;
+}
+
+.game-card__actions {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.game-card__btn {
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(15, 23, 42, 0.72);
+  color: #e2e8f0;
+  transition:
+    transform 0.15s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.game-card__btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(129, 140, 248, 0.6);
+  background: rgba(51, 65, 85, 0.78);
+}
+
+.game-card__btn:active {
+  transform: scale(0.97);
+}
+
+.game-card__btn:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 2px;
+}
+
+.game-card__btn--like:hover {
+  border-color: rgba(56, 189, 248, 0.7);
+  background: rgba(14, 165, 233, 0.18);
+  color: #bae6fd;
+}
+
+.game-card__btn--fav-active {
+  background: linear-gradient(135deg, rgba(250, 204, 21, 0.26), rgba(245, 158, 11, 0.22));
+  border-color: rgba(250, 204, 21, 0.75);
+  color: #fef08a;
+  box-shadow: 0 8px 20px -8px rgba(250, 204, 21, 0.55);
+}
+
+.game-card__btn--fav-active:hover {
+  background: linear-gradient(135deg, rgba(250, 204, 21, 0.34), rgba(245, 158, 11, 0.28));
+  border-color: rgba(253, 224, 71, 0.9);
 }
