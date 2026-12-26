@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 import './GameCard.css'
 
 /**
- * Interactive game card displaying emoji, title, rating, like counter, and favorite toggle.
+ * Interactive game card displaying emoji, title, genre, players count, like counter, and favorite toggle.
  */
-function GameCard({ title, emoji, rating }) {
+function GameCard({ name, players, emoji, genre }) {
   const [likes, setLikes] = useState(0)
   const [sevimli, setSevimli] = useState(false)
 
@@ -21,13 +21,16 @@ function GameCard({ title, emoji, rating }) {
       <div className="game-card__icon-wrap" aria-hidden="true">
         <span className="game-card__emoji">{emoji}</span>
       </div>
-      <h2 className="game-card__title">{title}</h2>
-      <div className="game-card__rating">
-        <span className="game-card__star" aria-hidden="true">
-          ⭐
+
+      <span className="game-card__genre">{genre}</span>
+
+      <h2 className="game-card__title">{name}</h2>
+
+      <div className="game-card__players">
+        <span className="game-card__players-icon" aria-hidden="true">
+          👥
         </span>
-        <span className="game-card__score">{rating}</span>
-        <span className="game-card__max">/ 10</span>
+        <span className="game-card__players-text">{players}</span>
       </div>
 
       <div className="game-card__actions">

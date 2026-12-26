@@ -4,8 +4,8 @@ Vite + React yordamida yaratilgan interaktiv sevimli o'yinlar kartochkalari loyi
 
 ## Xususiyatlar
 
-- `src/components/GameCard.jsx` — alohida komponent fayli (`title`, `emoji`, `rating` propslari, `likes` va `sevimli` `useState` holatlari, `useEffect` bilan `document.title` yangilash va konsolga chiqish).
-- `src/App.jsx` — `GameCard` komponenti 3 xil o'yin ma'lumoti bilan chaqirilgan.
+- `src/App.jsx` — 7 ta o'yin (`name`, `players`, `emoji`, `genre`) saqlovchi `games` massivi va `games.map(...)` orqali `key={game.name}` bilan `GameCard` chizilishi.
+- `src/components/GameCard.jsx` — `name`, `players`, `emoji`, `genre` propslari, `likes` va `sevimli` `useState` holatlari hamda `useEffect` hooklari.
 - Barcha stillar `className` orqali berilgan (`src/components/GameCard.css`, `src/App.css`).
 
 ## Ishga tushirish
